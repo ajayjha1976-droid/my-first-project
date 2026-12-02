@@ -12,7 +12,7 @@ export const papers = {
   "bcom": {title:"B.Com · Working capital", check:500000, options:["Current assets less current liabilities","Current assets plus current liabilities","Total assets less equity"], numberPrompt:"Enter net working capital in rupees.", question:"Current assets are ₹12 lakh and current liabilities are ₹7 lakh. Calculate net working capital and explain one limitation of the figure.", rubric:"1 mark for the formula. 1 mark for ₹5 lakh. 1 mark for a valid limitation such as collection timing or inventory liquidity."}
 };
 
-export const profile = "Ajay Kumar Jha is a senior finance and accounts professional with over 27 years of experience in financial reporting, taxation, project finance and statutory compliance. He is Senior Vice President – Finance & Accounts at Bhumika Group and previously served as CFO of Sikka Group. He holds a B.Com (Hons.) from Magadh University, a PGDM Executive, and a PGDM in Financial Management and Business Analytics.";
+export const profile = "Ajay Kumar Jha is a senior finance and accounts professional with over 27 years of experience in financial reporting, taxation, project finance and statutory compliance. He is Senior Vice President – Finance & Accounts at Bhumika Group and previously served as CFO of Sikka Group. He holds a PGDM (E) in Financial Management and Business Analytics.";
 
 export const curriculum = {
   "class-11": {"Board":"CBSE","Class":"11","Academic session":"2026–27","Chapter":"Recording of transactions","Difficulty":"Beginner","syllabus":"https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf"},
